@@ -1,0 +1,9 @@
+metric,value
+Total products,1000.0
+Annotated products,1000.0
+Products requiring review,223.0
+Missing field instances,99.0
+Duplicate records,10.0
+Label inconsistencies / uncertainty,207.0
+Annotation completion %,100.0
+Validation pass %,77.7

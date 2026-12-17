@@ -1,0 +1,10 @@
+Grocery Product Annotation & Quality Validation
+Synthetic demonstration dataset; not real Open Food Facts records.
+Total products: 1000
+Annotated products: 1000
+Products requiring review: 608
+Missing field instances: 99
+Duplicate records: 10
+Label inconsistencies / uncertainty: 600
+Annotation completion %: 100.0
+Validation pass %: 39.2

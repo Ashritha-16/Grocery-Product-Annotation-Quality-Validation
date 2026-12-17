@@ -1,0 +1,1001 @@
+product_name,generic_name,brand,source_category,ingredients,packaging,barcode,source_product_type
+Amul toned milk,Toned milk,,,,,8900000000000,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000001,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000002,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000003,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000004,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000005,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000006,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000007,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000008,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000009,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000010,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000011,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000012,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000013,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000014,Food
+,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000015,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000016,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000017,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000018,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000019,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000020,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000021,Non-food
+Amul toned milk,Toned milk,Amul,dairy & chilled,Milk,Pouch,8900000000022,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000023,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000024,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000025,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000026,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000027,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000028,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000029,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000023,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000031,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000032,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000033,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000034,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000035,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000036,Food
+Frozen green peas,Green peas,,Frozen Foods,Peas,Bag,8900000000037,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000038,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000039,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000040,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,,Bottle,8900000000041,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000042,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000043,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000044,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000045,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000046,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000047,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000048,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000049,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000050,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000051,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000052,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",,8900000000053,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000054,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000055,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000056,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000057,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000058,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000059,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000060,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000061,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000062,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000063,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000064,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000065,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000066,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,,Milk cultures,Cup,8900000000067,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000068,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000069,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000070,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000071,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000072,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000073,Food
+Dark chocolate bar,Chocolate,,Snacks,"Cocoa, sugar",Wrapper,8900000000074,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000075,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000076,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000077,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000078,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000079,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000080,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000081,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,,Box,8900000000082,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000083,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000084,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000085,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000086,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000087,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000088,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000089,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000090,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000091,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000092,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000093,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000094,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000095,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000096,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000097,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000098,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000099,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000100,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000101,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000102,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000103,Food
+,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000104,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000105,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,,8900000000106,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000107,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000108,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000109,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000110,Food
+Greek yogurt plain,Plain yogurt,,Dairy,Milk cultures,Cup,8900000000111,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000112,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000113,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000114,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000115,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000116,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000117,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000118,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000119,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000120,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000121,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000122,Food
+Chicken breast,Raw chicken,MeatCo,dairy & chilled,,Tray,8900000000123,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000124,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000125,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000126,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000120,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000128,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000129,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000130,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000131,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000132,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000133,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,,"Milk, salt",Packet,8900000000134,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000135,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000136,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000137,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000138,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000139,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000140,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000141,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000142,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000143,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000144,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000145,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000146,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000147,Food
+Frozen pizza,Cheese pizza,,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000148,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000149,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000150,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000151,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000152,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000153,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000154,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000155,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000156,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000157,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000158,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,,8900000000159,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000160,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000161,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000162,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000163,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,,Box,8900000000164,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000165,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000166,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000167,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000168,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000169,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000170,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000171,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000172,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000173,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000174,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000175,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000176,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000177,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000178,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000179,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000180,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000181,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000182,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000183,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000184,Food
+Whole wheat bread,Sliced bread,,Bakery,"Wheat flour, yeast",Packet,8900000000185,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000186,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000187,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000188,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000189,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000190,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000191,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000192,Food
+,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000193,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000194,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000195,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000196,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000197,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000198,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000199,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000200,Food
+Orange juice,Fruit juice,FreshSip,,Orange juice,Bottle,8900000000201,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000202,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000203,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000204,Food
+Roasted almonds,Almonds,NutHouse,Snacks,,Bag,8900000000205,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000206,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000207,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000208,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000209,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000210,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000211,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",,8900000000212,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000213,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000214,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000215,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000216,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000217,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000218,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000219,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000220,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000221,Food
+Cheddar cheese block,Cheddar cheese,,Dairy,"Milk, salt",Packet,8900000000222,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000223,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000217,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000225,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000226,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000227,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000228,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000229,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000230,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000231,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000232,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000233,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000234,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000235,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000236,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000237,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000238,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000239,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000240,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000241,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000242,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000243,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000244,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000245,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,,Can,8900000000246,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000247,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000248,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000249,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000250,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000251,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000252,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000253,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000254,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000255,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000256,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000257,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000258,Food
+Basmati rice,Rice,,Pantry Staples,Basmati rice,Bag,8900000000259,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000260,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000261,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000262,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000263,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000264,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,,8900000000265,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000266,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000267,Food
+Sparkling water,Carbonated water,AquaPure,,"Water, carbon dioxide",Can,8900000000268,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000269,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000270,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000271,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000272,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000273,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000274,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000275,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000276,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000277,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000278,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000279,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000280,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000281,Food
+,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000282,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000283,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000284,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000285,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000286,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,,Cup,8900000000287,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000288,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000289,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000290,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000291,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000292,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000293,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000294,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000295,Food
+Vanilla muffins,Muffins,,Bakery,"Flour, sugar, egg",Box,8900000000296,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000297,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000298,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000299,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000300,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000301,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000302,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000303,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000304,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000305,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000306,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000307,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000308,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000309,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000310,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000311,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000312,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000313,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000314,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000315,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000316,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000317,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",,8900000000318,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000319,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000320,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000314,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000322,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000323,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000324,Food
+Basmati rice,Rice,GrainGold,dairy & chilled,Basmati rice,Bag,8900000000325,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000326,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000327,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,,Bottle,8900000000328,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000329,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000330,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000331,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000332,Food
+Orange juice,Fruit juice,,Beverages,Orange juice,Bottle,8900000000333,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000334,Food
+Instant coffee,Coffee powder,BrewCo,,Coffee,Jar,8900000000335,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000336,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000337,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000338,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000339,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000340,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000341,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000342,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000343,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000344,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000345,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000346,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000347,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000348,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000349,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000350,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000351,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000352,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000353,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000354,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000355,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000356,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000357,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000358,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000359,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000360,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000361,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000362,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000363,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000364,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000365,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000366,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000367,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000368,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,,Bag,8900000000369,Food
+Olive oil,Extra virgin olive oil,,Pantry Staples,Olive oil,Bottle,8900000000370,Food
+,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",,8900000000371,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000372,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000373,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000374,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000375,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000376,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000377,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000378,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000379,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000380,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000381,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000382,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000383,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000384,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000385,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000386,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000387,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000388,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000389,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000390,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000391,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000392,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000393,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000394,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000395,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000396,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000397,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000398,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000399,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000400,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000401,Food
+Potato chips,Salted chips,Crunchy,,"Potato, oil, salt",Packet,8900000000402,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000403,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000404,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000405,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000406,Food
+Fresh apples,Apples,,Fruits and Vegetables,Apples,Bag,8900000000407,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000408,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000409,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,,Can,8900000000410,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000411,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000412,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000413,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000414,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000415,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000416,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000417,Non-food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000411,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000419,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000420,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000421,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000422,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000423,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",,8900000000424,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000425,Food
+Dark chocolate bar,Chocolate,CocoaCo,dairy & chilled,"Cocoa, sugar",Wrapper,8900000000426,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000427,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000428,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000429,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000430,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000431,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000432,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000433,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000434,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000435,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000436,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000437,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000438,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000439,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000440,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000441,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000442,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000443,Food
+Sparkling water,Carbonated water,,Beverages,"Water, carbon dioxide",Can,8900000000444,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000445,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000446,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000447,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000448,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000449,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000450,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,,Bag,8900000000451,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000452,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000453,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000454,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000455,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000456,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000457,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000458,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000459,Food
+,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000460,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000461,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000462,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000463,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000464,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000465,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000466,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000467,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000468,Food
+Roasted almonds,Almonds,NutHouse,,Almonds,Bag,8900000000469,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000470,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000471,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000472,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000473,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000474,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000475,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000476,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,,8900000000477,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000478,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000479,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000480,Food
+Tomato ketchup,Tomato sauce,,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000481,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000482,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000483,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000484,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000485,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000486,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000487,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000488,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000489,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000490,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000491,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,,Wrapper,8900000000492,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000493,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000494,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000495,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000496,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000497,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000498,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000499,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000500,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000501,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000502,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000503,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000504,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000505,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000506,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000507,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000508,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000509,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000510,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000511,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000512,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000513,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000514,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000508,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000516,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000517,Food
+Baby spinach,Spinach leaves,,Fruits and Vegetables,Spinach,Bag,8900000000518,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000519,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000520,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000521,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000522,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000523,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000524,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000525,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000526,Non-food
+Shampoo,Hair shampoo,CarePlus,dairy & chilled,"Water, surfactants",Bottle,8900000000527,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000528,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000529,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",,8900000000530,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000531,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000532,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,,Jar,8900000000533,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000534,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000535,Food
+Dark chocolate bar,Chocolate,CocoaCo,,"Cocoa, sugar",Wrapper,8900000000536,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000537,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000538,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000539,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000540,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000541,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000542,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000543,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000544,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000545,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000546,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000547,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000548,Non-food
+,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000549,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000550,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000551,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000552,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000553,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000554,Food
+Instant coffee,Coffee powder,,Beverages,Coffee,Jar,8900000000555,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000556,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000557,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000558,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000559,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000560,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000561,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000562,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000563,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000564,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000565,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000566,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000567,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000568,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000569,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000570,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000571,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000572,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000573,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,,Packet,8900000000574,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000575,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000576,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000577,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000578,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000579,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000580,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000581,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000582,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,,8900000000583,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000584,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000585,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000586,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000587,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000588,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000589,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000590,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000591,Food
+Dishwash liquid,Dishwashing liquid,,Other,Surfactants,Bottle,8900000000592,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000593,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000594,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000595,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000596,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000597,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000598,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000599,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000600,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000601,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000602,Food
+Whole wheat bread,Sliced bread,DailyBake,,"Wheat flour, yeast",Packet,8900000000603,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000604,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000605,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000606,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000607,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000608,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000609,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000610,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000611,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000605,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000613,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000614,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,,Bottle,8900000000615,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000616,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000617,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000618,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000619,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000620,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000621,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000622,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000623,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000624,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000625,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000626,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000627,Food
+Baby spinach,Spinach leaves,GreenLeaf,dairy & chilled,Spinach,Bag,8900000000628,Food
+Chicken breast,Raw chicken,,Meat and Seafood,Chicken,Tray,8900000000629,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000630,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000631,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000632,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000633,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000634,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000635,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,,8900000000636,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000637,Non-food
+,Toned milk,Amul,Dairy,Milk,Pouch,8900000000638,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000639,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000640,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000641,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000642,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000643,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000644,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000645,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000646,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000647,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000648,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000649,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000650,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000651,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000652,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000653,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000654,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000655,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,,Bottle,8900000000656,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000657,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000658,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000659,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000660,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000661,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000662,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000663,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000664,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000665,Food
+Potato chips,Salted chips,,Snacks,"Potato, oil, salt",Packet,8900000000666,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000667,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000668,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000669,Food
+Vanilla muffins,Muffins,BakeFresh,,"Flour, sugar, egg",Box,8900000000670,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000671,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000672,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000673,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000674,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000675,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000676,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000677,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000678,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000679,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000680,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000681,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000682,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000683,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000684,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000685,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000686,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000687,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000688,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,,8900000000689,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000690,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000691,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000692,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000693,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000694,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000695,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000696,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,,Bag,8900000000697,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000698,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000699,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000700,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000701,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000702,Non-food
+Shampoo,Hair shampoo,,Other,"Water, surfactants",Bottle,8900000000703,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000704,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000705,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000706,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000707,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000708,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000702,Non-food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000710,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000711,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000712,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000713,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000714,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000715,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000716,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000717,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000718,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000719,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000720,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000721,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000722,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000723,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000724,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000725,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000726,Food
+,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000727,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000728,Food
+Orange juice,Fruit juice,FreshSip,dairy & chilled,Orange juice,Bottle,8900000000729,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000730,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000731,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000732,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000733,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000734,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000735,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000736,Food
+Fresh apples,Apples,FarmFresh,,Apples,Bag,8900000000737,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,,Bag,8900000000738,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000739,Food
+Tuna chunks,Canned tuna,,Meat and Seafood,"Tuna, water",Can,8900000000740,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000741,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",,8900000000742,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000743,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000744,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000745,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000746,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000747,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000748,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000749,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000750,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000751,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000752,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000753,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000754,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000755,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000756,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000757,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000758,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000759,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000760,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000761,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000762,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000763,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000764,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000765,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000766,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000767,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000768,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000769,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000770,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000771,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000772,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000773,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000774,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000775,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000776,Food
+Roasted almonds,Almonds,,Snacks,Almonds,Bag,8900000000777,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000778,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,,Packet,8900000000779,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000780,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000781,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000782,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000783,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000784,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000785,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000786,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000787,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000788,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000789,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000790,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000791,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000792,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000793,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000794,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,,8900000000795,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000796,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000797,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000798,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000799,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000800,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000801,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000802,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000803,Food
+Baby spinach,Spinach leaves,GreenLeaf,,Spinach,Bag,8900000000804,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000805,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000799,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000807,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000808,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000809,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000810,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000811,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000812,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000813,Non-food
+Amul toned milk,Toned milk,,Dairy,Milk,Pouch,8900000000814,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000815,Food
+,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000816,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000817,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000818,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000819,Food
+Potato chips,Salted chips,Crunchy,Snacks,,Packet,8900000000820,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000821,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000822,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000823,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000824,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000825,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000826,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000827,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000828,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000829,Food
+Frozen pizza,Cheese pizza,QuickMeal,dairy & chilled,"Wheat, cheese, tomato",Box,8900000000830,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000831,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000832,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000833,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000834,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000835,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000836,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000837,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000838,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000839,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000840,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000841,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000842,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000843,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000844,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000845,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000846,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000847,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,,8900000000848,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000849,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000850,Food
+Frozen green peas,Green peas,,Frozen Foods,Peas,Bag,8900000000851,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000852,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000853,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000854,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000855,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000856,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000857,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000858,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000859,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000860,Food
+Orange juice,Fruit juice,FreshSip,Beverages,,Bottle,8900000000861,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000862,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000863,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000864,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000865,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000866,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000867,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000868,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000869,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000870,Food
+Chicken breast,Raw chicken,MeatCo,,Chicken,Tray,8900000000871,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000872,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000873,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000874,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000875,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000876,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000877,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000878,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000879,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000880,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000881,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000882,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000883,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000884,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000885,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000886,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000887,Food
+Dark chocolate bar,Chocolate,,Snacks,"Cocoa, sugar",Wrapper,8900000000888,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000889,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000890,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000891,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000892,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000893,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000894,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000895,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000896,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000897,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000898,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000899,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000900,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",,8900000000901,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,,Pouch,8900000000902,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000896,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000904,Food
+,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000905,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000906,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000907,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000908,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000909,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000910,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000911,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000912,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000913,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000914,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000915,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000916,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000917,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000918,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000919,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000920,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000921,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000922,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000923,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000924,Food
+Greek yogurt plain,Plain yogurt,,Dairy,Milk cultures,Cup,8900000000925,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000926,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000927,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000928,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000929,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000930,Food
+Roasted almonds,Almonds,NutHouse,dairy & chilled,Almonds,Bag,8900000000931,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000932,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000933,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000934,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000935,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000936,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000937,Food
+Tuna chunks,Canned tuna,OceanCatch,,"Tuna, water",Can,8900000000938,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000939,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000940,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000941,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000942,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,,Bottle,8900000000943,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000944,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000945,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000946,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000947,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000948,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000949,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000950,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000951,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000952,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000953,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",,8900000000954,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000955,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000956,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000957,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000958,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000959,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000960,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000961,Food
+Frozen pizza,Cheese pizza,,Frozen Foods,"Wheat, cheese, tomato",Box,8900000000962,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000963,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000964,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000965,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000966,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000967,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000968,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000969,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000970,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000971,Food
+Sparkling water,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000972,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000973,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000974,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000975,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000976,Food
+Whole wheat bread,Sliced bread,DailyBake,Bakery,"Wheat flour, yeast",Packet,8900000000977,Food
+Vanilla muffins,Muffins,BakeFresh,Bakery,"Flour, sugar, egg",Box,8900000000978,Food
+Fresh apples,Apples,FarmFresh,Fruits and Vegetables,Apples,Bag,8900000000979,Food
+Baby spinach,Spinach leaves,GreenLeaf,Fruits and Vegetables,Spinach,Bag,8900000000980,Food
+Chicken breast,Raw chicken,MeatCo,Meat and Seafood,Chicken,Tray,8900000000981,Food
+Tuna chunks,Canned tuna,OceanCatch,Meat and Seafood,"Tuna, water",Can,8900000000982,Food
+Frozen green peas,Green peas,FrostFarm,Frozen Foods,Peas,Bag,8900000000983,Food
+Frozen pizza,Cheese pizza,QuickMeal,Frozen Foods,,Box,8900000000984,Food
+Basmati rice,Rice,GrainGold,Pantry Staples,Basmati rice,Bag,8900000000985,Food
+Olive oil,Extra virgin olive oil,Oliva,Pantry Staples,Olive oil,Bottle,8900000000986,Food
+Tomato ketchup,Tomato sauce,Saucy,Pantry Staples,"Tomato, sugar, vinegar",Bottle,8900000000987,Food
+Dishwash liquid,Dishwashing liquid,CleanHome,Other,Surfactants,Bottle,8900000000988,Non-food
+Shampoo,Hair shampoo,CarePlus,Other,"Water, surfactants",Bottle,8900000000989,Non-food
+Amul toned milk,Toned milk,Amul,Dairy,Milk,Pouch,8900000000990,Food
+Greek yogurt plain,Plain yogurt,MilkyMist,Dairy,Milk cultures,Cup,8900000000991,Food
+Cheddar cheese block,Cheddar cheese,DairyBest,Dairy,"Milk, salt",Packet,8900000000992,Food
+Orange juice,Fruit juice,FreshSip,Beverages,Orange juice,Bottle,8900000000993,Food
+,Carbonated water,AquaPure,Beverages,"Water, carbon dioxide",Can,8900000000994,Food
+Instant coffee,Coffee powder,BrewCo,Beverages,Coffee,Jar,8900000000995,Food
+Potato chips,Salted chips,Crunchy,Snacks,"Potato, oil, salt",Packet,8900000000996,Food
+Roasted almonds,Almonds,NutHouse,Snacks,Almonds,Bag,8900000000997,Food
+Dark chocolate bar,Chocolate,CocoaCo,Snacks,"Cocoa, sugar",Wrapper,8900000000998,Food
+Whole wheat bread,Sliced bread,,Bakery,"Wheat flour, yeast",Packet,8900000000999,Food
